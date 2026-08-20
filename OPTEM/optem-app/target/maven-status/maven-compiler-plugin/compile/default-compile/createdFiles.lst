@@ -1,0 +1,14 @@
+com\optem\ui\AjustesView.class
+com\optem\ui\LoginView$1.class
+com\optem\ui\SplashScreen.class
+com\optem\logic\ActividadManager.class
+com\optem\ui\LoginView.class
+com\optem\MainApp.class
+com\optem\models\Actividad.class
+com\optem\auth\AuthManager.class
+com\optem\ui\AddAccountDialog.class
+com\optem\database\LocalDB.class
+com\optem\ui\AddAccountDialog$UserData.class
+com\optem\database\LocalDB$1.class
+com\optem\ui\SplashScreen$OnLoadingComplete.class
+com\optem\auth\AuthManager$1.class
